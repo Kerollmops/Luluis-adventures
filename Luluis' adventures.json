@@ -78,8 +78,12 @@
       "placement": "bottom-left",
       "showWatermark": true
     },
-    "authorIds": [],
-    "authorUsernames": [],
+    "authorIds": [
+      "WRuZXrFHRLOFz3JL2ljSZC1NRd43"
+    ],
+    "authorUsernames": [
+      "Kerollmops"
+    ],
     "categories": [
       "rpg"
     ],
@@ -425,6 +429,74 @@
           "identifier": "https://asset-resources.gdevelop.io/public-resources/Resource bars/pixel art/c090d31cafed0c8ef7bb4d5af75a7dbf7149bcc03a7d5d63ae997d59100e362e_Flat Bar White Border.png",
           "name": "Flat Bar White Border.png"
         }
+      },
+      {
+        "file": "assets/TilesetFloor.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/TilesetFloor.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/UglyCarpet.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "UglyCarpet.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/UglyCarpet.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/UglyCarpet.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/CarpetTrigger.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "CarpetTrigger.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Ninja Adventure Houses_16x16 atlas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Ninja Adventure Houses_16x16 atlas.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Ninja Adventure/Tilemap/3bf3380d447d18563fdbe6ca7056b7d9b281b8862807fe60fca17b4ca9b04014_Ninja Adventure Houses_16x16 atlas.png",
+          "name": "Ninja Adventure Houses_16x16 atlas.png"
+        }
+      },
+      {
+        "file": "assets/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite3.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -491,13 +563,18 @@
         "gridType": "rectangular",
         "gridWidth": 8,
         "gridHeight": 8,
+        "gridDepth": 32,
         "gridOffsetX": 0,
         "gridOffsetY": 0,
+        "gridOffsetZ": 0,
         "gridColor": 10401023,
         "gridAlpha": 0.2,
         "snap": true,
         "zoomFactor": 0.6285751298948268,
-        "windowMask": false
+        "windowMask": false,
+        "selectedLayer": "",
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [
         {
@@ -526,6 +603,12 @@
             },
             {
               "name": "Tilemap_Water"
+            },
+            {
+              "name": "Ninja_Adventure_Houses_16x16"
+            },
+            {
+              "name": "InvisibleWall"
             }
           ]
         },
@@ -562,8 +645,8 @@
           "name": "House2",
           "persistentUuid": "50cf5a76-1b21-413d-b097-4006410e19a0",
           "width": 0,
-          "x": 669,
-          "y": 198,
+          "x": 668,
+          "y": 197,
           "zOrder": 18,
           "numberProperties": [],
           "stringProperties": [],
@@ -1172,11 +1255,11 @@
         {
           "angle": 0,
           "customSize": true,
-          "height": 16,
+          "height": 15,
           "layer": "",
           "name": "E",
           "persistentUuid": "f3745d28-ecfe-4aa1-ad5d-c3d0ed30886e",
-          "width": 16,
+          "width": 18,
           "x": 678,
           "y": 185,
           "zOrder": 600,
@@ -1798,6 +1881,122 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "ChamanCarpetTrigger",
+          "persistentUuid": "7521533e-3794-4388-aa85-02a1bf347891",
+          "width": 16,
+          "x": 752,
+          "y": 240,
+          "zOrder": 34,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 16,
+          "layer": "",
+          "name": "CarpetTrigger2",
+          "persistentUuid": "7c48dd6e-b1a0-496a-9093-bced3322e422",
+          "width": 16,
+          "x": 648,
+          "y": 192,
+          "zOrder": 602,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 16,
+          "layer": "",
+          "name": "CarpetTrigger3",
+          "persistentUuid": "6392a467-c90b-4c6f-af07-fede58f7bd09",
+          "width": 16,
+          "x": 752,
+          "y": 144,
+          "zOrder": 603,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 8,
+          "layer": "",
+          "name": "Tilemap_House",
+          "persistentUuid": "9350af19-717d-418e-803e-6c580902d6cd",
+          "width": 8,
+          "x": 1080,
+          "y": -80,
+          "zOrder": -2000,
+          "numberProperties": [],
+          "stringProperties": [
+            {
+              "name": "tilemap",
+              "value": "{\"tileWidth\":8,\"tileHeight\":8,\"dimX\":10,\"dimY\":6,\"layers\":[{\"id\":0,\"alpha\":1,\"tiles\":[[1344,1345,1346,1347,1348,1348,1348,1348,1348,1349],[1400,1401,1402,1403,1404,1404,1404,1404,1404,1573],[1456,1457,1458,1459,1460,1460,1460,1460,1404,1573],[1512,1513,1514,1515,1516,1516,1516,1516,1404,1573],[1568,1569,1570,1571,1572,1572,1572,1572,1404,1573],[1624,1745,1626,1627,1628,1628,1628,1628,1404,1629]]}]}"
+            }
+          ],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 16,
+          "layer": "",
+          "name": "ChamanCarpetOut",
+          "persistentUuid": "927c8089-d8f2-493a-84da-a9f22dfc7434",
+          "width": 16,
+          "x": 1096,
+          "y": -44,
+          "zOrder": 605,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 16,
+          "layer": "",
+          "name": "Ninja_Adventure_Houses_16x16",
+          "persistentUuid": "5e0b1ce3-ccfa-4548-93b6-624559d06817",
+          "width": 16,
+          "x": 1072,
+          "y": -96,
+          "zOrder": -2000,
+          "numberProperties": [],
+          "stringProperties": [
+            {
+              "name": "tilemap",
+              "value": "{\"tileWidth\":16,\"tileHeight\":16,\"dimX\":6,\"dimY\":4,\"layers\":[{\"id\":0,\"alpha\":1,\"tiles\":[[140,176,176,176,176,141],[143,-1,-1,-1,-1,143],[143,-1,-1,-1,-1,143],[173,-1,-1,175,175,174]]}]}"
+            }
+          ],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 8,
+          "layer": "",
+          "name": "InvisibleWall",
+          "persistentUuid": "1991df0d-a927-4ec8-910a-b181219c5c21",
+          "width": 96,
+          "x": 1056,
+          "y": -32,
+          "zOrder": 606,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -1817,6 +2016,7 @@
           "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "Player",
+          "persistentUuid": "b870d956-7480-4b27-94aa-adada94ed59e",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
@@ -2493,6 +2693,7 @@
           "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "NPC",
+          "persistentUuid": "a7ea4dd5-bd8c-4582-a43f-337cd0a5ff6a",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
@@ -2534,6 +2735,7 @@
           "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "Tree1",
+          "persistentUuid": "af3dc6d0-75bc-489d-acff-fb605a84aab4",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
@@ -2654,6 +2856,7 @@
           "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "Bush1",
+          "persistentUuid": "6079586d-a17d-4fe7-9845-b516d78c97eb",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
@@ -2714,11 +2917,17 @@
           "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "House1",
+          "persistentUuid": "12dd9ce5-d952-4a11-b9a6-73a9605822d5",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
+          "behaviors": [
+            {
+              "name": "House1Behavior",
+              "type": "House1::House1Behavior"
+            }
+          ],
           "animations": [
             {
               "name": "",
@@ -2774,6 +2983,7 @@
           "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "House2",
+          "persistentUuid": "98919189-cf4d-4b9e-9c02-e7133bd1d826",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
@@ -2833,6 +3043,7 @@
         {
           "assetStoreId": "",
           "name": "E",
+          "persistentUuid": "f1b14835-609a-49e6-a159-0965ce0091e0",
           "type": "BitmapText::BitmapTextObject",
           "variables": [],
           "effects": [
@@ -2871,6 +3082,7 @@
         {
           "assetStoreId": "",
           "name": "E2",
+          "persistentUuid": "7044db85-11d4-43b4-af93-87a9cd9e3158",
           "type": "BitmapText::BitmapTextObject",
           "variables": [],
           "effects": [
@@ -3044,6 +3256,7 @@
         {
           "assetStoreId": "",
           "name": "Tilemap_Ground",
+          "persistentUuid": "90c6d9aa-a2b6-47d5-a499-10b8ebbc75a8",
           "type": "TileMap::SimpleTileMap",
           "variables": [],
           "effects": [],
@@ -3059,6 +3272,7 @@
         {
           "assetStoreId": "",
           "name": "Tilemap_Water",
+          "persistentUuid": "8fca026a-6baf-46cc-8c2e-96e14499e5f2",
           "type": "TileMap::SimpleTileMap",
           "variables": [],
           "effects": [],
@@ -3070,6 +3284,309 @@
             "tileSize": 16,
             "tilesWithHitBox": "168,196,224,252,169,197,225,253,170,198,226,254,171,199,227,255,172,200,228,256,173,201,229,257,174,202,230,258,175,203,231,259,176,204,232,260,177,205,233,261,234,262,284,285,286,287,288"
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "ChamanCarpetTrigger",
+          "persistentUuid": "135a8d7d-c237-4719-8785-8f6ca0a2dec4",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "ChamanCarpetTrigger",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "CarpetTrigger.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 64
+                          },
+                          {
+                            "x": 0,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "CarpetTrigger2",
+          "persistentUuid": "7c66163b-9846-425a-bec7-49e3bd856364",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "CarpetTrigger",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "CarpetTrigger.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "CarpetTrigger3",
+          "persistentUuid": "ba2a31e2-d35d-4992-beee-a06244f2e105",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "CarpetTrigger",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "CarpetTrigger.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "name": "Tilemap_House",
+          "persistentUuid": "62c6a2d1-73ec-4c5a-9649-e4fac4d079ac",
+          "type": "TileMap::SimpleTileMap",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "content": {
+            "atlasImage": "TilesetWater.png",
+            "rowCount": 34,
+            "columnCount": 56,
+            "tileSize": 8,
+            "tilesWithHitBox": ""
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "ChamanCarpetOut",
+          "persistentUuid": "47232551-a925-475b-82f4-87debd278430",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "UglyCarpet.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 16.5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 16
+                          },
+                          {
+                            "x": 64,
+                            "y": 16
+                          },
+                          {
+                            "x": 64,
+                            "y": 47
+                          },
+                          {
+                            "x": 0,
+                            "y": 47
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "31ab1eae0e74f9a6d398230dc0fb93402b0cbac847158078e24062f561ce6ab4",
+          "name": "Ninja_Adventure_Houses_16x16",
+          "persistentUuid": "625092fc-013a-4f63-a368-017553f9c0fe",
+          "type": "TileMap::SimpleTileMap",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "content": {
+            "atlasImage": "Ninja Adventure Houses_16x16 atlas.png",
+            "rowCount": 23,
+            "columnCount": 33,
+            "tileSize": 16,
+            "tilesWithHitBox": "140,141,174,173,175,142,143,176,177,144,145,178,179,146,206,239,207,240,208,241,209,242,210,243,211,244,212,245,272,305,273,306,307,275,308,276,309,277,310,278,311,339,372,405,340,406,341,407,342,408,343,376,409,274"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "InvisibleWall",
+          "persistentUuid": "20c37c7f-896c-4846-bb41-5c63859a2a19",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "NewSprite",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 64
+                          },
+                          {
+                            "x": 0,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -3083,6 +3600,9 @@
               },
               {
                 "objectName": "Tilemap_Ground"
+              },
+              {
+                "objectName": "Tilemap_House"
               }
             ]
           },
@@ -3096,6 +3616,18 @@
                 "objectName": "House1"
               },
               {
+                "objectName": "ChamanCarpetTrigger"
+              },
+              {
+                "objectName": "ChamanCarpetOut"
+              },
+              {
+                "objectName": "CarpetTrigger2"
+              },
+              {
+                "objectName": "CarpetTrigger3"
+              },
+              {
                 "objectName": "Tree1"
               },
               {
@@ -3103,6 +3635,12 @@
               },
               {
                 "objectName": "Bush1"
+              },
+              {
+                "objectName": "Ninja_Adventure_Houses_16x16"
+              },
+              {
+                "objectName": "InvisibleWall"
               }
             ]
           },
@@ -3255,6 +3793,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Dialogue",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -3524,6 +4063,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Touch control",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -3643,6 +4183,68 @@
             }
           ],
           "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "Player",
+                "ChamanCarpetTrigger",
+                "0",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "Player",
+                "=",
+                "ChamanCarpetOut.CenterX()",
+                "=",
+                "ChamanCarpetOut.CenterY() - (Player.Height() / 1.5)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "Player",
+                "ChamanCarpetOut",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "Player",
+                "=",
+                "ChamanCarpetTrigger.CenterX()",
+                "=",
+                "ChamanCarpetTrigger.CenterY() + Player.Height()"
+              ]
+            }
+          ]
         }
       ],
       "layers": [
@@ -3762,6 +4364,10 @@
           "type": "FlippableCapability::FlippableBehavior"
         },
         {
+          "name": "House1Behavior",
+          "type": "House1::House1Behavior"
+        },
+        {
           "name": "MultitouchButton",
           "type": "SpriteMultitouchJoystick::MultitouchButton"
         },
@@ -3784,6 +4390,10 @@
         {
           "name": "Text",
           "type": "TextContainerCapability::TextContainerBehavior"
+        },
+        {
+          "name": "TileMap",
+          "type": "TileMap::TileMapBehavior"
         },
         {
           "name": "TopDownMovement",
@@ -3821,13 +4431,18 @@
         "gridType": "rectangular",
         "gridWidth": 32,
         "gridHeight": 32,
+        "gridDepth": 32,
         "gridOffsetX": 0,
         "gridOffsetY": 0,
+        "gridOffsetZ": 0,
         "gridColor": 10401023,
         "gridAlpha": 0.2,
         "snap": false,
         "zoomFactor": 0.7294011173167864,
-        "windowMask": false
+        "windowMask": false,
+        "selectedLayer": "",
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [
         {
@@ -4583,6 +5198,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Health display",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -4623,6 +5239,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Your turn",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -4922,6 +5539,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Their turn",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -5158,6 +5776,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Battle End",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -49162,6 +49781,78 @@
         }
       ],
       "eventsBasedObjects": []
+    },
+    {
+      "author": "",
+      "category": "",
+      "dimension": "",
+      "extensionNamespace": "",
+      "fullName": "",
+      "gdevelopVersion": "",
+      "helpPath": "",
+      "iconUrl": "",
+      "name": "House1",
+      "previewIconUrl": "",
+      "shortDescription": "",
+      "version": "",
+      "description": "",
+      "tags": [],
+      "authorIds": [],
+      "dependencies": [],
+      "globalVariables": [],
+      "sceneVariables": [],
+      "eventsFunctions": [],
+      "eventsFunctionsFolderStructure": {
+        "folderName": "__ROOT"
+      },
+      "eventsBasedBehaviors": [
+        {
+          "description": "",
+          "fullName": "",
+          "helpPath": "",
+          "iconUrl": "",
+          "name": "House1Behavior",
+          "objectType": "Sprite",
+          "previewIconUrl": "",
+          "eventsFunctions": [
+            {
+              "fullName": "",
+              "functionType": "Action",
+              "name": "doStepPreEvents",
+              "sentence": "",
+              "events": [],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "supplementaryInformation": "Sprite",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "House1::House1Behavior",
+                  "type": "behavior"
+                }
+              ],
+              "objectGroups": []
+            }
+          ],
+          "eventsFunctionsFolderStructure": {
+            "folderName": "__ROOT",
+            "children": [
+              {
+                "functionName": "doStepPreEvents"
+              }
+            ]
+          },
+          "propertyDescriptors": [],
+          "propertiesFolderStructure": {
+            "folderName": "__ROOT"
+          }
+        }
+      ],
+      "eventsBasedObjects": []
     }
   ],
   "eventsFunctionsExtensionsFolderStructure": {
@@ -49213,6 +49904,9 @@
             "itemName": "YSort"
           }
         ]
+      },
+      {
+        "itemName": "House1"
       }
     ]
   },
