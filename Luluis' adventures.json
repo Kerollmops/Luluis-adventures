@@ -609,6 +609,9 @@
             },
             {
               "name": "InvisibleWall"
+            },
+            {
+              "name": "Chantalus_Shaman"
             }
           ]
         },
@@ -1997,19 +2000,36 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Chantalus_Shaman",
+          "persistentUuid": "98606e2c-5535-4089-bbb3-cd459cd8ae4a",
+          "width": 16,
+          "x": 1144,
+          "y": -72,
+          "zOrder": 44,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
         {
           "assetStoreId": "",
           "name": "DialogBox",
+          "persistentUuid": "80942552-75a1-4d02-8edb-ff3ffe778888",
           "type": "TwoChoicesDialogBoxes::TwoChoicesDialogBox",
           "variant": "Black and white dialog",
           "variables": [],
           "effects": [],
           "behaviors": [],
           "content": {
-            "TextMessage": "Do you want to battle? I have the best creatures in town!"
+            "TextMessage": "..."
           }
         },
         {
@@ -2696,7 +2716,14 @@
           "persistentUuid": "a7ea4dd5-bd8c-4582-a43f-337cd0a5ff6a",
           "type": "Sprite",
           "updateIfNotVisible": false,
-          "variables": [],
+          "variables": [
+            {
+              "name": "Dialogue",
+              "persistentUuid": "6eebe13d-99bc-4bfc-bc1e-676861f33744",
+              "type": "string",
+              "value": "Tu veux te battre? J'ai les meilleurs Chihuahua du bois!"
+            }
+          ],
           "effects": [],
           "behaviors": [],
           "animations": [
@@ -3587,6 +3614,55 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Chantalus_Shaman",
+          "persistentUuid": "a9c7fffa-fe54-4cac-aec0-c11345f76131",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Dialogue",
+              "persistentUuid": "01d942b7-cc17-4e28-819e-2f9ed3dbecfa",
+              "type": "string",
+              "value": "Donne-moi tes Chihuahuas bléssés, je vais les remettre sur pieds."
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Down",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.20000000298023224,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "ACharDown1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 7.927276611328125,
+                        "y": 15.236364364624023
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -3666,6 +3742,9 @@
           },
           {
             "objectName": "NPC"
+          },
+          {
+            "objectName": "Chantalus_Shaman"
           },
           {
             "objectName": "DialogBox"
@@ -3793,7 +3872,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Dialogue",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -3848,6 +3926,17 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "DialogBox",
+                    "Text",
+                    "=",
+                    "NPC.Dialogue"
+                  ]
+                },
                 {
                   "type": {
                     "value": "Show"
@@ -3984,6 +4073,17 @@
                     },
                     {
                       "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "DialogBox",
+                        "Text",
+                        "=",
+                        "\"...\""
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "Show"
                       },
                       "parameters": [
@@ -4032,6 +4132,17 @@
                   },
                   "parameters": [
                     "DialogBox"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "DialogBox",
+                    "Text",
+                    "=",
+                    "\"...\""
                   ]
                 },
                 {
@@ -4464,6 +4575,7 @@
         {
           "folded": true,
           "name": "State",
+          "persistentUuid": "64e4e4fd-412a-4b20-b68c-68c9bced1e04",
           "type": "string",
           "value": "WaitPlayerChoice"
         }
