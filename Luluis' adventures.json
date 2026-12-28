@@ -545,7 +545,14 @@
     ]
   },
   "objectsGroups": [],
-  "variables": [],
+  "variables": [
+    {
+      "name": "Chihuahua_health",
+      "persistentUuid": "0e0eabc4-9dfa-4102-9425-e3939da6199f",
+      "type": "number",
+      "value": 100
+    }
+  ],
   "layouts": [
     {
       "b": 146,
@@ -2016,6 +2023,21 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 15,
+          "layer": "",
+          "name": "E",
+          "persistentUuid": "f8089d22-666f-422f-80ff-73497eb838e8",
+          "width": 18,
+          "x": 1140,
+          "y": -95,
+          "zOrder": 600,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -2029,7 +2051,9 @@
           "effects": [],
           "behaviors": [],
           "content": {
-            "TextMessage": "..."
+            "TextMessage": "...",
+            "LabelButtonID0": "Oui",
+            "LabelButtonID1": "Non"
           }
         },
         {
@@ -2043,6 +2067,7 @@
           "effects": [],
           "behaviors": [
             {
+              "isFolded": true,
               "name": "TopDownMovement",
               "type": "TopDownMovementBehavior::TopDownMovementBehavior",
               "useLegacyTurnBack": false,
@@ -2059,6 +2084,7 @@
               "viewpoint": "TopDown"
             },
             {
+              "isFolded": true,
               "name": "TopDownMovementAnimator",
               "type": "TopDownMovementAnimator::TopDownMovementAnimator",
               "Animation": "Animation",
@@ -2070,6 +2096,7 @@
               "AnimationDirection": 0
             },
             {
+              "isFolded": true,
               "name": "TopDownMultitouchMapper",
               "type": "SpriteMultitouchJoystick::TopDownMultitouchMapper",
               "TopDownMovement": "TopDownMovement",
@@ -2078,6 +2105,7 @@
               "StickMode": "8 Directions"
             },
             {
+              "isFolded": true,
               "name": "YSort",
               "type": "YSort::YSort"
             }
@@ -3627,7 +3655,7 @@
               "name": "Dialogue",
               "persistentUuid": "01d942b7-cc17-4e28-819e-2f9ed3dbecfa",
               "type": "string",
-              "value": "Donne-moi tes Chihuahuas bléssés, je vais les remettre sur pieds."
+              "value": "As-tu des Chihuahuas bléssés ? Veux-tu que je les soigne ?"
             }
           ],
           "effects": [],
@@ -3872,7 +3900,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "Dialogue",
+          "name": "Dialogue Combat",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
@@ -4045,6 +4073,299 @@
                       "parameters": [
                         "",
                         "\"Battle\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "TwoChoicesDialogBoxes::TwoChoicesDialogBox::IsNoClicked"
+                      },
+                      "parameters": [
+                        "DialogBox",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Hide"
+                      },
+                      "parameters": [
+                        "DialogBox"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "DialogBox",
+                        "Text",
+                        "=",
+                        "\"...\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "E",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "Player",
+                        "TopDownMovement",
+                        "yes"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustResumed"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Transition"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "DialogBox"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "DialogBox",
+                    "Text",
+                    "=",
+                    "\"...\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "E",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "Player",
+                    "TopDownMovement",
+                    "yes"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Dialogue Chantal Shaman",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Or"
+                  },
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "value": "KeyFromTextPressed"
+                      },
+                      "parameters": [
+                        "",
+                        "\"e\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SpriteMultitouchJoystick::IsButtonPressed"
+                      },
+                      "parameters": [
+                        "",
+                        "1",
+                        "\"A\"",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                },
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "Player",
+                    "Chantalus_Shaman",
+                    "20",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "DialogBox",
+                    "Text",
+                    "=",
+                    "Chantalus_Shaman.Dialogue"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "DialogBox",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "E"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "Player",
+                    "TopDownMovement",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "Talk.wav",
+                    "",
+                    "50",
+                    "1"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Visible"
+                  },
+                  "parameters": [
+                    "DialogBox"
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "TwoChoicesDialogBoxes::TwoChoicesDialogBox::IsYesClicked"
+                      },
+                      "parameters": [
+                        "DialogBox",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "Transition",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "FlashTransitionPainter::FlashTransitionPainter::PaintEffect"
+                      },
+                      "parameters": [
+                        "Transition",
+                        "FlashTransitionPainter",
+                        "\"148;6;189\"",
+                        "1",
+                        "\"Circular\"",
+                        "\"Forward\"",
+                        "255",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Wait"
+                      },
+                      "parameters": [
+                        "1.25"
                       ]
                     }
                   ]
@@ -4868,6 +5189,7 @@
           "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "Player",
+          "persistentUuid": "3ce41305-60ac-4c75-b3e7-ac7718f27656",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
@@ -5127,6 +5449,7 @@
         {
           "assetStoreId": "3d6c54e76a9a06cbd7629c1e78388d4ab808bbf36d644c61d6a14c9ad34d4f89",
           "name": "PlayerHealthBar",
+          "persistentUuid": "19bf3f88-3426-42cb-a536-f8104c63f58a",
           "type": "PanelSpriteContinuousBar::PanelSpriteContinuousBar",
           "variant": "Big Red Flat Bar",
           "variables": [],
@@ -5302,6 +5625,17 @@
                 "\"Background\"",
                 ""
               ]
+            },
+            {
+              "type": {
+                "value": "Health::Health::SetHealth"
+              },
+              "parameters": [
+                "Player",
+                "Health",
+                "Chihuahua_health",
+                ""
+              ]
             }
           ]
         },
@@ -5310,7 +5644,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Health display",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -5351,7 +5684,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Your turn",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -5446,6 +5778,16 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Chihuahua_health",
+                        "=",
+                        "Player.Health::Health()"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "PopScene"
@@ -5588,7 +5930,7 @@
                       "parameters": [
                         "Enemy",
                         "Health",
-                        "10",
+                        "RandomInRange(2, 15)",
                         "",
                         "",
                         ""
@@ -5651,7 +5993,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Their turn",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -5825,7 +6166,7 @@
                       "parameters": [
                         "Player",
                         "Health",
-                        "10",
+                        "RandomInRange(2, 15)",
                         "",
                         "",
                         ""
@@ -5888,7 +6229,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Battle End",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -5926,6 +6266,16 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Chihuahua_health",
+                    "=",
+                    "Player.Health::Health()"
+                  ]
+                },
                 {
                   "type": {
                     "value": "PopScene"
